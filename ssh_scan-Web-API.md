@@ -1,9 +1,9 @@
-# ssh_scan API documentation
+# ssh_scan Web API
 
-**API Version:** 1.0
-**Status:** not ready
+**API Version:** 1.0 <br>
+**Status:** *not ready*
 
-This document explains the ssh_scan Web API, intended to be used in the Web API for ssh_scan.
+This document explains the ssh_scan Web API, intended to be used in the web interface for ssh_scan.
 
 ## Protocol Calls
 

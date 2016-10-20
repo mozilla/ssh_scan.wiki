@@ -7,7 +7,7 @@ This document explains the ssh_scan Web API, intended to be used in the web inte
 
 ## Protocol Calls
 
-### scan
+### `scan`
 
 **API Call:** `scan` <br>
 **API Method:** `POST`
@@ -24,7 +24,7 @@ Examples:
 * `/api/v1/scan?target=115.223.33.44`
   * `port=9999` (POST data)
 
-### __version__
+### `__version__`
 
 **API Call:** `__version__` <br>
 **API Method:** `GET`
@@ -35,7 +35,7 @@ Example:
 * `/api/v1/__version__`
   * Returns `{ "ssh_scan_version": "0.0.1", "api_version": "1" }`
 
-### __lbheartbeat__
+### `__lbheartbeat__`
 
 **API Call:** `__lbheartbeat__` <br>
 **API Method:** `GET`

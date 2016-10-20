@@ -34,3 +34,14 @@ Returns version details for ssh_scan being used and API.
 Example:
 * `/api/v1/__version__`
   * Returns `{ "ssh_scan_version": "0.0.1", "api_version": "1" }`
+
+### __lbheartbeat__
+
+**API Call:** `__lbheartbeat__` <br>
+**API Method:** `GET`
+
+Indicates whether the API is up and working(200) or not.
+
+Example:
+* `/api/v1/__lbheartbeat__`
+  * Returns `{ "status": "OK", "message": "Keep sending requests. I am still alive." }`

@@ -20,8 +20,8 @@ POST Parameters:
 * `port` on which to scan (optional)
 
 Examples:
-* `/api/v1/scan?host=www.mozilla.org`
-* `/api/v1/scan?host=115.223.33.44`
+* `/api/v1/scan?target=www.mozilla.org`
+* `/api/v1/scan?target=115.223.33.44`
   * `port=9999` (POST data)
 
 ### __version__

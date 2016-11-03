@@ -20,8 +20,8 @@ POST Parameters:
 * `port` on which to scan (optional)
 
 Examples:
-* `/api/v1/scan?target=www.mozilla.org`
-* `/api/v1/scan?target=115.223.33.44`
+* `/api/v0.0.1/scan?target=www.mozilla.org`
+* `/api/v0.0.1/scan?target=115.223.33.44`
   * `port=9999` (POST data)
 
 ### `__version__`
@@ -32,7 +32,7 @@ Examples:
 Returns version details for ssh_scan being used and API.
 
 Example:
-* `/api/v1/__version__`
+* `/api/v0.0.1/__version__`
   * Returns `{ "ssh_scan_version": "0.0.1", "api_version": "1" }`
 
 ### `__lbheartbeat__`
@@ -43,5 +43,5 @@ Example:
 Indicates whether the API is up and working(200) or not.
 
 Example:
-* `/api/v1/__lbheartbeat__`
+* `/api/v0.0.1/__lbheartbeat__`
   * Returns `{ "status": "OK", "message": "Keep sending requests. I am still alive." }`

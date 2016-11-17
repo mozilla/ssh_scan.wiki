@@ -41,6 +41,12 @@ Parameters:
 GET Parameters:
 * `uuid` on which to scan (optional)
 
+Returns:
+* A JSON array of ssh_scan results
+  [{}]
+* A JSON document indicating the scan is not complete
+  {"completed": false}
+
 Examples:
 * `/api/v0.0.1/scan/results?uuid=uuid_string`
 * `/api/v0.0.1/scan/results?uuid=uuid_string`

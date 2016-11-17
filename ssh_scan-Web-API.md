@@ -19,6 +19,10 @@ Parameters:
 POST Parameters:
 * `port` on which to scan (optional)
 
+Returns:
+* A JSON document including the uuid for a given scan or an error
+    {uuid: uuid_string}
+
 Examples:
 * `/api/v0.0.1/scan?target=www.mozilla.org`
 * `/api/v0.0.1/scan?target=115.223.33.44`

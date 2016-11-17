@@ -27,7 +27,7 @@ Examples:
 ### `scan/results`
 
 **API Call:** `scan/results` <br>
-**API Method:** `POST`
+**API Method:** `GET`
 
 Retrieves the results or status of a given ssh_scan_api request
 Parameters:

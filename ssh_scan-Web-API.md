@@ -21,7 +21,8 @@ POST Parameters:
 
 Returns:
 * A JSON document including the uuid for a given scan or an error
-    {uuid: uuid_string}
+    
+   {uuid: uuid_string}
 
 Examples:
 * `/api/v0.0.1/scan?target=www.mozilla.org`

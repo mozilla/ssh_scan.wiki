@@ -43,7 +43,7 @@ GET Parameters:
 
 Returns:
 * A JSON array of ssh_scan results
-  [{}]
+  [{...}]
 * A JSON document indicating the scan is not complete
   {"completed": false}
 

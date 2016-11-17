@@ -24,6 +24,22 @@ Examples:
 * `/api/v0.0.1/scan?target=115.223.33.44`
   * `port=9999` (POST data)
 
+### `scan/results`
+
+**API Call:** `scan/results` <br>
+**API Method:** `POST`
+
+Retrieves the results or status of a given ssh_scan_api request
+Parameters:
+* `uuid` (required), which is the uuid for a given scan
+
+GET Parameters:
+* `uuid` on which to scan (optional)
+
+Examples:
+* `/api/v0.0.1/scan/results?uuid=uuid_string`
+* `/api/v0.0.1/scan/results?uuid=uuid_string`
+
 ### `__version__`
 
 **API Call:** `__version__` <br>

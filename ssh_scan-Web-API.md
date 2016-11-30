@@ -65,7 +65,7 @@ Returns:
   {"job": false}
 * A JSON document indicating the scan is not complete
   {"job": true
-   <job_contents>
+   job_contents
   }
 
 Examples:

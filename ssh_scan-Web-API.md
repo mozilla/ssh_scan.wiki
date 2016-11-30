@@ -51,6 +51,26 @@ Examples:
 * `/api/v0.0.1/scan/results?uuid=uuid_string`
 * `/api/v0.0.1/scan/results?uuid=uuid_string`
 
+### `work`
+
+**API Call:** `work` <br>
+**API Method:** `GET`
+
+Retrieves the next unit of work
+Parameters:
+* `worker_id` (required), which is the unique id for a given worker instance
+
+Returns:
+* A job for worker to perform
+  {"job": false}
+* A JSON document indicating the scan is not complete
+  {"job": true
+   <job_contents>
+  }
+
+Examples:
+* `/api/v0.0.1/work/results?worker_id=worker_id_string`
+
 ### `__version__`
 
 **API Call:** `__version__` <br>

@@ -89,7 +89,7 @@ Returns:
   {"accepted": "false"}
 
 Examples:
-* `/api/v0.0.1/work/results?worker_id=worker_id_string,uuid=uuid_string`
+* `/api/v0.0.1/work/results/worker_id_string/uuid_string`
 * {ssh_scan_json_result} (POST data)
 
 ### `__version__`

@@ -20,14 +20,10 @@ First, make sure you follow the project's README.md and have a source checkout o
 
 **5. The uuid you're getting back is the unique identifier for the scan.  If you look at STDOUT for the worker process, you will see that one of your workers has picked up the job, performed the scan, and posted the results back to the API.**
 
-`I, [2016-12-01T15:36:13.895878 #4629]  INFO -- : Worker 8bb60add-9c3d-4e8a-bd54-67293e4d001b started job`
-
-`I, [2016-12-01T15:36:13.896095 #4629]  INFO -- : Started ssh_scan of ssh.mozilla.com:22`
-
-`I, [2016-12-01T15:36:16.303698 #4629]  INFO -- : Completed ssh_scan of ssh.mozilla.com:22`
-
-`I, [2016-12-01T15:36:16.303864 #4629]  INFO -- : Worker 8bb60add-9c3d-4e8a-bd54-67293e4d001b finished job`
-
-`I, [2016-12-01T15:36:16.308648 #4629]  INFO -- : Worker 8bb60add-9c3d-4e8a-bd54-67293e4d001b posted results for job`
+    I, [2016-12-01T15:36:13.895878 #4629]  INFO -- : Worker 8bb60add-9c3d-4e8a-bd54-67293e4d001b started job
+    I, [2016-12-01T15:36:13.896095 #4629]  INFO -- : Started ssh_scan of ssh.mozilla.com:22
+    I, [2016-12-01T15:36:16.303698 #4629]  INFO -- : Completed ssh_scan of ssh.mozilla.com:22
+    I, [2016-12-01T15:36:16.303864 #4629]  INFO -- : Worker 8bb60add-9c3d-4e8a-bd54-67293e4d001b finished job
+    I, [2016-12-01T15:36:16.308648 #4629]  INFO -- : Worker 8bb60add-9c3d-4e8a-bd54-67293e4d001b posted results for job
 
 **LEFT_OFF_HERE** (Due to the fact we have yet to complete the datastore element for the API, we're stopping here until that part is complete).  That work is scheduled to happen soon via (https://github.com/mozilla/ssh_scan/issues/266)

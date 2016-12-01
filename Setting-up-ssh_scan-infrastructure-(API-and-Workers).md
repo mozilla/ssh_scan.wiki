@@ -4,19 +4,22 @@ First, make sure you follow the project's README.md and have a source checkout o
 
 **1. Start the API like so...**
 
-`$ ./bin/ssh_scan_api`
+    $ ./bin/ssh_scan_api 
+    == Sinatra (v1.4.7) has taken the stage on 8000 for development with backup from Thin
+    Thin web server (v1.7.0 codename Dunder Mifflin)
+    Maximum connections set to 1024
+    Listening on 127.0.0.1:8000, CTRL+C to stop
 
 **2. Start one or more Workers like so... (1 is enough to test with, but you can start as many as you like)**
 
-`$ ./bin/ssh_scan_worker`
+    $ ./bin/ssh_scan_worker
 
 **3. At this point, assuming the worker(s) can talk to the api, the worker(s) will begin polling the API for jobs available in the background.**
 
 **4. You can now task a scan to the API via simple curl request...**
 
-`$ curl -k -X POST https://127.0.0.1:8000/api/v0.0.1/scan?target=ssh.mozilla.com`
-
-`{"uuid":"80ec9e08-2019-4998-8670-2ff7a1063245"}`
+    $ curl -k -X POST https://127.0.0.1:8000/api/v0.0.1/scan?target=ssh.mozilla.com
+    {"uuid":"80ec9e08-2019-4998-8670-2ff7a1063245"}
 
 **5. The uuid you're getting back is the unique identifier for the scan.  If you look at STDOUT for the worker process, you will see that one of your workers has picked up the job, performed the scan, and posted the results back to the API.**
 

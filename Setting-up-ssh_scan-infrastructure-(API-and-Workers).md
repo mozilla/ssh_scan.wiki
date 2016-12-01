@@ -23,8 +23,7 @@ Listening on 127.0.0.1:8000, CTRL+C to stop`
 
 **5. The uuid you're getting back is the unique identifier for the scan.  If you look at STDOUT for the worker process, you will see that one of your workers has picked up the job, performed the scan, and posted the results back to the API.**
 
-`$ ./bin/ssh_scan_worker 
-I, [2016-12-01T15:36:13.895878 #4629]  INFO -- : Worker 8bb60add-9c3d-4e8a-bd54-67293e4d001b started job
+`I, [2016-12-01T15:36:13.895878 #4629]  INFO -- : Worker 8bb60add-9c3d-4e8a-bd54-67293e4d001b started job
 I, [2016-12-01T15:36:13.896095 #4629]  INFO -- : Started ssh_scan of ssh.mozilla.com:22
 I, [2016-12-01T15:36:16.303698 #4629]  INFO -- : Completed ssh_scan of ssh.mozilla.com:22
 I, [2016-12-01T15:36:16.303864 #4629]  INFO -- : Worker 8bb60add-9c3d-4e8a-bd54-67293e4d001b finished job

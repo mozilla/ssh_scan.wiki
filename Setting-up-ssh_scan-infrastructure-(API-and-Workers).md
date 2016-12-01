@@ -18,8 +18,13 @@ First, make sure you follow the project's README.md and have a source checkout o
 
 **4. You can now task a scan to the API via simple curl request...**
 
+    **With authentication disabled (default)**    
     $ curl -k -X POST https://127.0.0.1:8000/api/v0.0.1/scan?target=ssh.mozilla.com
     {"uuid":"80ec9e08-2019-4998-8670-2ff7a1063245"}
+
+    **With authentication enabled**
+    $ curl -k -H "SSH_SCAN_AUTH_TOKEN: INSERT_STARLORD_TOKEN" -X POST https://127.0.0.1:8000/api/v0.0.1/scan?target=ssh.mozilla.com
+    {"uuid":"f82aa543-0e2f-4637-afe1-e3c20b32fb1f"}
 
 **5. The uuid you're getting back is the unique identifier for the scan.  If you look at STDOUT for the worker process, you will see that one of your workers has picked up the job, performed the scan, and posted the results back to the API.**
 

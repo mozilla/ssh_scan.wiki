@@ -14,7 +14,7 @@ Listening on 127.0.0.1:8000, CTRL+C to stop`
 
 `$ ./bin/ssh_scan_worker`
 
-**3. At this point, assuming the worker can talk to the api, the worker will begin polling the API for jobs available in the background.**
+**3. At this point, assuming the worker(s) can talk to the api, the worker(s) will begin polling the API for jobs available in the background.**
 
 **4. You can now task a scan to the API via simple curl request...**
 

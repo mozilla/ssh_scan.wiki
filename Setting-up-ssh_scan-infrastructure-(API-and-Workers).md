@@ -6,14 +6,6 @@ First, make sure you follow the project's README.md and have a source checkout o
 
 `$ ./bin/ssh_scan_api`
 
-`== Sinatra (v1.4.7) has taken the stage on 8000 for development with backup from Thin`
-
-`Thin web server (v1.7.0 codename Dunder Mifflin)`
-
-`Maximum connections set to 1024`
-
-`Listening on 127.0.0.1:8000, CTRL+C to stop`
-
 **2. Start one or more Workers like so... (1 is enough to test with, but you can start as many as you like)**
 
 `$ ./bin/ssh_scan_worker`

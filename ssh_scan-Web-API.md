@@ -71,6 +71,27 @@ Returns:
 Examples:
 * `/api/v0.0.1/work/results?worker_id=worker_id_string`
 
+### `work/results`
+
+**API Call:** `work/results` <br>
+**API Method:** `POST`
+
+Posts completed work back to data store
+Parameters:
+* `worker_id` (required), which is the unique id for a given worker instance
+* `uuid` (required), which is the unique id for a given work unit
+* `results` (required), the results of a given scan
+
+Returns:
+* An acknowledgement that work was accepted
+  {"accepted": "true"}
+* An acknowledgement that work was accepted
+  {"accepted": "false"}
+
+Examples:
+* `/api/v0.0.1/work/results?worker_id=worker_id_string,uuid=uuid_string`
+* {ssh_scan_json_result} (POST data)
+
 ### `__version__`
 
 **API Call:** `__version__` <br>

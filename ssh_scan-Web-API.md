@@ -25,8 +25,8 @@ Returns:
    {uuid: uuid_string}
 
 Examples:
-* `/api/v0.0.1/scan?target=www.mozilla.org`
-* `/api/v0.0.1/scan?target=115.223.33.44`
+* `/api/v1/scan?target=www.mozilla.org`
+* `/api/v1/scan?target=115.223.33.44`
   * `port=9999` (POST data)
 
 ### `scan/results`
@@ -48,8 +48,8 @@ Returns:
   {"completed": false}
 
 Examples:
-* `/api/v0.0.1/scan/results?uuid=uuid_string`
-* `/api/v0.0.1/scan/results?uuid=uuid_string`
+* `/api/v1/scan/results?uuid=uuid_string`
+* `/api/v1/scan/results?uuid=uuid_string`
 
 ### `work`
 
@@ -69,7 +69,7 @@ Returns:
   }
 
 Examples:
-* `/api/v0.0.1/work/results?worker_id=worker_id_string`
+* `/api/v1/work/results?worker_id=worker_id_string`
 
 ### `work/results`
 
@@ -89,7 +89,7 @@ Returns:
   {"accepted": "false"}
 
 Examples:
-* `/api/v0.0.1/work/results/worker_id_string/uuid_string`
+* `/api/v1/work/results/worker_id_string/uuid_string`
 * {ssh_scan_json_result} (POST data)
 
 ### `__version__`
@@ -100,7 +100,7 @@ Examples:
 Returns version details for ssh_scan being used and API.
 
 Example:
-* `/api/v0.0.1/__version__`
+* `/api/v1/__version__`
   * Returns `{ "ssh_scan_version": "0.0.1", "api_version": "1" }`
 
 ### `__lbheartbeat__`
@@ -111,5 +111,5 @@ Example:
 Indicates whether the API is up and working(200) or not.
 
 Example:
-* `/api/v0.0.1/__lbheartbeat__`
+* `/api/v1/__lbheartbeat__`
   * Returns `{ "status": "OK", "message": "Keep sending requests. I am still alive." }`

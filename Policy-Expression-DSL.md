@@ -20,7 +20,7 @@ rules:
 ```
 which would match against `(ssh_version == 2.0) && (ssh_lib == openssh) && (5.0 <= ssh_lib_version < 5.4)`.
 ### Possible extensions
-1. Just a case (by default we can only do and). This way we can do `not`, `or`, `and` and give the user control.
+(1) Just a case (by default we can only do and). This way we can do `not`, `or`, `and` and give the user control.
 ```
 rules:
   or:
@@ -31,7 +31,7 @@ rules:
       ssh_version_eq: 1.34
       ssh_lib_eq: dropbear
 ```
-2. So far the policy file looks something like
+(2) So far the policy file looks something like
 ```
 rules:
   ...

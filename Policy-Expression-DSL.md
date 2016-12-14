@@ -44,7 +44,7 @@ encryption:
   ...
 (so on)
 ```
-    However, we could alternatively have something like
+However, we could alternatively have something like
 ```
 rules:
   ...
@@ -58,7 +58,7 @@ defaults:
     ...
   (so on)
 ```
-    and using YAML anchors, we can specify multiple policy specifications in less, even specifying which policy specification to run
+and using YAML anchors, we can specify multiple policy specifications in less, even specifying which policy specification to run
 ```
 rules:
   openssh_2: # fire openssh_2
@@ -88,4 +88,4 @@ openssh_3:
   encryption:
   - algo4
 ```
-    [YAML tutorial](https://learnxinyminutes.com/docs/yaml/)
+[YAML tutorial](https://learnxinyminutes.com/docs/yaml/)

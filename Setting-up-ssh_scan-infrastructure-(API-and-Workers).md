@@ -22,24 +22,17 @@ First, make sure you follow the project's README.md and have a source checkout o
     $ curl -k -X POST http://127.0.0.1:8000/api/v1/scan?target=ssh.mozilla.com
     {"uuid":"80ec9e08-2019-4998-8670-2ff7a1063245"}
 
-    **With authentication enabled**
-    $ curl -k -H "SSH_SCAN_AUTH_TOKEN: INSERT_STARLORD_TOKEN" -X POST http://127.0.0.1:8000/api/v1/scan?target=ssh.mozilla.com
-    {"uuid":"80ec9e08-2019-4998-8670-2ff7a1063245"}
-
 **5. The uuid you're getting back is the unique identifier for the scan.  If you look at STDOUT for the worker process, you will see that one of your workers has picked up the job, performed the scan, and posted the results back to the API.**
 
-    I, [2016-12-01T15:36:13.895878 #4629]  INFO -- : Worker 8bb60add-9c3d-4e8a-bd54-67293e4d001b started job
-    I, [2016-12-01T15:36:13.896095 #4629]  INFO -- : Started ssh_scan of ssh.mozilla.com:22
-    I, [2016-12-01T15:36:16.303698 #4629]  INFO -- : Completed ssh_scan of ssh.mozilla.com:22
-    I, [2016-12-01T15:36:16.303864 #4629]  INFO -- : Worker 8bb60add-9c3d-4e8a-bd54-67293e4d001b finished job
-    I, [2016-12-01T15:36:16.308648 #4629]  INFO -- : Worker 8bb60add-9c3d-4e8a-bd54-67293e4d001b posted results for job
+    I, [2016-12-16T15:38:05.653737 #49586]  INFO -- : No jobs available (waiting 5 seconds)
+    I, [2016-12-16T15:38:10.660099 #49586]  INFO -- : Started job: 26f20433-d8df-4ce3-b587-6fdc1dda5ea2
+    I, [2016-12-16T15:38:13.452838 #49586]  INFO -- : Completed job: 26f20433-d8df-4ce3-b587-6fdc1dda5ea2
+    I, [2016-12-16T15:38:13.457450 #49586]  INFO -- : Posted job: 26f20433-d8df-4ce3-b587-6fdc1dda5ea2
+    I, [2016-12-16T15:38:13.459702 #49586]  INFO -- : No jobs available (waiting 5 seconds)
 
 **6. When the scan is completed you can perform a REST request to return the scan result.**
 
     **With authentication disabled (default)**
     $ curl -k https://sshscan.rubidus.com/api/v1/scan/results?uuid=80ec9e08-2019-4998-8670-2ff7a1063245
-
-    **With authentication enabled**
-    $ curl -k -H "SSH_SCAN_AUTH_TOKEN: INSERT_STARLORD_TOKEN" https://sshscan.rubidus.com/api/v1/scan/results?uuid=80ec9e08-2019-4998-8670-2ff7a1063245
 
 **7. The response to the request in #6 will be equivalent to the content found in https://github.com/mozilla/ssh_scan/blob/master/examples/github.com.json, but will contain the content for the server you scanned.**

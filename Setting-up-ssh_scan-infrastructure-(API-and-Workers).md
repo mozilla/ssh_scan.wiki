@@ -35,7 +35,9 @@ First, make sure you follow the project's README.md and have a source checkout o
     **With authentication disabled (default)**
     $ curl -k https://sshscan.rubidus.com/api/v1/scan/results?uuid=80ec9e08-2019-4998-8670-2ff7a1063245
 
-The response to the curl request will be equivalent to the content found in https://github.com/mozilla/ssh_scan/blob/master/examples/github.com.json, but will contain the content for the server you scanned.**
+The response to the curl request will be equivalent to the content found in https://github.com/mozilla/ssh_scan/blob/master/examples/github.com.json, but will contain the content for the server you scanned.
+
+You now have a working infrastructure, but you may want to add a couple things to make things just a little nicer with authentication and SSL/TLS termination w/ nginx.
 
 **7. Enabling authentication**
 

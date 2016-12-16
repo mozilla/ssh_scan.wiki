@@ -1,5 +1,3 @@
-# Proposed DSL for policy expression
-
 Policy files, stored at `policy/*.yml` can specified through the `-P` flag. If no policy file is specified, all the policy files will be checked to see whether scan results match the rules in the file. When such a file is encountered, it  is taken as the policy file. If no policy files match, the fallback policy file is `mozilla_modern.yml`.
 
 ## Specifying rules

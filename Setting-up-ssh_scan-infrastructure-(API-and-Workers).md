@@ -58,7 +58,7 @@ After this, you can restart the ssh_scan_api process and then specify the API to
 
 And that's it, you've enabled authentication!
 
-**7. Setup Nginx**
+**8. Setup Nginx**
 
 The preferred mechanism for setting up ssh_scan infrastructure is hosting the API behind nginx.  For one reason, this will afford better performance and scalability options as you scale the implementation and two so you can simplify all of your SSL/TLS termination to nginx.
 

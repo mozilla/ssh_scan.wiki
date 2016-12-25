@@ -1,7 +1,22 @@
 Policy files, stored at `policy/*.yml` can specified through the `-P` flag. If no policy file is specified, all the policy files will be checked to see whether scan results match the rules in the file. When such a file is encountered, it  is taken as the policy file. If no policy files match, the fallback policy file is `mozilla_modern.yml`.
 
 ## Specifying rules
-<script src="https://gist.github.com/agaurav77/194c05607c706c39005fdbc25eed6540.js"></script>
+```yaml
+# rules have variables, which are simple rules
+rules:
+  a: 
+    - ssh_lib_eq
+    - openssh
+  b:
+    - ssh_version_gt
+    - 1.99
+  ...
+
+# rulesets are evaluated, each ruleset is made up of simple rules
+rulesets:
+  mozilla_modern: "a && b"
+  mozilla_intermediate: "a && (b || c)"
+```
 
 ## Possible extensions
 1. So far the policy file looks something like

@@ -1,5 +1,6 @@
 ## Checklist
 - [x] single rule parser (eq, neq, gt, lt, gte, lte)
+- [ ] boolean parser
 - [ ] abstract away single rule parsing, implement `rules`
 - [ ] complex rules, `rulesets`
 - [ ] allow `rulesets` to specify policy file outside of current file

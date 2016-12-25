@@ -1,4 +1,12 @@
-Policy files, stored at `policy/*.yml` can specified through the `-P` flag. If no policy file is specified, all the policy files will be checked to see whether scan results match the rules in the file. When such a file is encountered, it  is taken as the policy file. If no policy files match, the fallback policy file is `mozilla_modern.yml`.
+## Checklist
+- [x] single rule parser (eq, neq, gt, lt, gte, lte)
+- [ ] abstract away single rule parsing, implement `rules`
+- [ ] complex rules, `rulesets`
+- [ ] allow `rulesets` to specify policy file outside of current file
+- [ ] allow multiple policy sets in one file (and `defaults` anchoring)
+
+## Intro
+Policy files, stored at `policy/*.yml` can be specified through the `-P` flag. If no policy file is specified, all the policy files will be checked to see whether scan results match the rules in the file. When such a file is encountered, it  is taken as the policy file. If no policy files match, the fallback policy file is `mozilla_modern.yml`.
 
 ## Specifying rules
 ```yaml

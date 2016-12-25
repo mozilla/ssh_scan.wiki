@@ -1,8 +1,8 @@
 ## Checklist
 - [x] single rule parser (eq, neq, gt, lt, gte, lte)
-- [ ] boolean parser
 - [ ] abstract away single rule parsing, implement `rules`
-- [ ] complex rules, `rulesets`
+- [ ] boolean parser, `ruleset`
+- [ ] allow `rulesets`
 - [ ] allow `rulesets` to specify policy file outside of current file
 - [ ] allow multiple policy sets in one file (and `defaults` anchoring)
 
@@ -21,14 +21,21 @@ rules:
     - 1.99
   ...
 
-# rulesets are evaluated, each ruleset is made up of simple rules
-rulesets:
-  mozilla_modern: "a && b"
-  mozilla_intermediate: "a && (b || c)"
+# a ruleset is the final condition on which this policy file should be used
+ruleset: "a && b"
 ```
 
 ## Possible extensions
-1. So far the policy file looks something like
+1. The plural of `ruleset` could be something like
+    ```yaml
+    ...
+    rulesets:
+      mozilla_modern: "a && b"
+      mozilla_intermediate: "a && (b || !c)"
+    ```
+    both for which this policy file will be used, on a first-match basis.
+
+2. So far the policy file looks something like
 
     ```yaml
     rules:
@@ -42,7 +49,6 @@ rulesets:
       ...
     encryption:
       ...
-    (so on)
     ```
 
     However, we could alternatively have something like
@@ -90,7 +96,7 @@ rulesets:
       - algo4
     ```
 
-2. As [gerhard-tinned](/gerhard-tinned) mentioned in [#293](/mozilla/ssh_scan/issues/293), we could also have another layer of hierarchy for rules. A master policy file may look like
+3. As [gerhard-tinned](/gerhard-tinned) mentioned in [#293](/mozilla/ssh_scan/issues/293), we could also have another layer of hierarchy for rules. A master policy file may look like
 
     ```yaml
     rulesets:

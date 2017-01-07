@@ -53,26 +53,25 @@ Returns:
 
 Examples:
 * `/api/v1/scan/results?uuid=uuid_string`
-* `/api/v1/scan/results?uuid=uuid_string`
 
 ### `scan/results/delete`
 
-**API Call:** `scan/results/delete/worker_id/uuid` <br>
+**API Call:** `scan/results/delete/uuid` <br>
 **API Method:** `POST`
 
-Deletes the scan with their specific `worker_id` and `uuid`.
+Deletes the scan with their specific `uuid`.
 
 Parameters:
 * `uuid` (required), which is the uuid for a given scan
 * `worker_id` (required), which is the unique id for a given worker instance
 
 Returns:
-* A JSON document indicating the worker_id or uuid is not found
+* A JSON document indicating if the uuid is not found
 ```json  
 {"deleted": false}
 ```
 Examples:
-* `/api/v1/scan/results/delete/worker_id/uuid`
+* `/api/v1/scan/results/delete/uuid`
 
 ### `scan/results/delete`
 
@@ -109,52 +108,6 @@ Returns:
 Examples:
 * `/api/v1/work/results?worker_id=worker_id_string`
 
-### `work/results`
-
-**API Call:** `work/results/insert` <br>
-**API Method:** `POST`
-
-Posts completed work back to data store.
-
-Parameters:
-* `worker_id` (required), which is the unique id for a given worker instance
-* `uuid` (required), which is the unique id for a given work unit
-* `results` (required), the results of a given scan
-
-Returns:
-* An acknowledgment that work was accepted
-```json
-{"accepted": "true"}
-```
-* An acknowledgment that work was not accepted
-```json
-{"accepted": "false"}
-```
-
-Examples:
-* `/api/v1/work/results/insert/worker_id_string/uuid_string`
-* {ssh_scan_json_result} (POST data)
-
-### `work/results`
-
-**API Call:** `work/results/worker_id/uuid` <br>
-**API Method:** `POST`
-
-Retrieves the results or status of a given ssh_scan_api request with specific worker_id and uuid.
-
-Parameters:
-* `worker_id` (required), which is the unique id for a given worker instance
-* `uuid` (required), which is the unique id for a given work unit
-
-Returns:
-* A JSON array of ssh_scan results
-  [{...}]
-* An acknowledgment that result was not found
-  {"accepted": "false"}
-
-Examples:
-* `/api/v1/work/results/worker_id_string/uuid_string`
-
 ### `__version__`
 
 **API Call:** `__version__` <br>
@@ -163,7 +116,7 @@ Examples:
 Returns version details for ssh_scan being used and API.
 
 Example:
-* `/api/v1/__version__`
+* `/__version__`
   * Returns `{ "ssh_scan_version": "0.0.1", "api_version": "1" }`
 
 ### `__lbheartbeat__`

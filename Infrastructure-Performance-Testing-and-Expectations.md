@@ -10,7 +10,7 @@ Based on some basic observation, we would expect a worker to complete a given sc
 |4|1.33|80|
 |5|1.67|100|
 
-Next up we gathered data from real targets to established an empirical avg per worker scan as 2.1085664518000002...
+Next up we gathered data from real targets to established an empirical avg per worker scan as 2.11 seconds...
 
 |**# of Workers**|**# of request per second**|**# of request per min**|
 |---|---|---|

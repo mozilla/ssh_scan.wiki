@@ -20,7 +20,7 @@ Next up we gathered data from real targets to established an empirical avg per w
 |4|1.90|113.82|
 |5|2.37|142.28|
 
-After this we will run actual scans against real-life targets and monitor the end-to-end performance, which will include the non-worker functions, so we can see what our admin overhead is on tasking/etc.
+After this we will run actual scans against real-life targets and monitor the end-to-end performance, which will include the non-worker functions, so we can see what our admin overhead is on tasking/queing/etc.  It will also consider that some operations are happening in parallel, like the inbound queuing, so there may be gains or minimal time loss there in terms of positive/negative queue pressure.
 
 |**# of Workers**|**# of request per second**|**# of request per min**|
 |---|---|---|

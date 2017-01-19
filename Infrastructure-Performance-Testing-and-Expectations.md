@@ -10,15 +10,15 @@ Based on some basic observation, we would expect a worker to complete a given sc
 |4|1.33|80|
 |5|1.67|100|
 
-Next up we gather data from real targets to establish an empirical avg per worker and then populate that via the table...
+Next up we gathered data from real targets to established an empirical avg per worker scan as 2.1085664518000002...
 
 |**# of Workers**|**# of request per second**|**# of request per min**|
 |---|---|---|
-|1|?|?|
-|2|?|?|
-|3|?|?|
-|4|?|?|
-|5|?|?|
+|1|0.47|28.46|
+|2|0.95|56.91|
+|3|1.42|85.37|
+|4|1.90|113.82|
+|5|2.37|142.28|
 
 After this we will run actual scans against real-life targets and monitor the end-to-end performance, which will include the non-worker functions, so we can see what our admin overhead is on tasking/etc.
 

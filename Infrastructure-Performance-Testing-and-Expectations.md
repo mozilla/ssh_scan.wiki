@@ -29,3 +29,5 @@ After this we will run actual scans against real-life targets and monitor the en
 |3|?|?|
 |4|?|?|
 |5|?|?|
+
+In talking with April, Observatory #'s are around in the hundreds per minute.  We likely won't be enabled by default so our scale will be much less, but to plan for worst case, let's shoot for 500/min as our max threshold, but maybe phase 1 is is 100/min.
